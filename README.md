@@ -5,14 +5,13 @@ Nesta atividade, vamos montar um programa para praticar funções em JavaScript 
 
 ## Informações Gerais
 
-- Nome:
+- Nome: Matheus Possemato Lopes
 - Matricula:
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+<<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>![alt text]({1360F902-43E5-4346-9540-A2F3A1C5858E}.png)
 
-<<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+<<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >> ![alt text]({ACF4015B-FD35-4BDA-BCF0-1E43AB4C7DCC}-1.png)
 
-<<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
-
+<<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >> ![alt text]({2C77B05E-8DD6-4859-B19C-71881B27431E}.png)

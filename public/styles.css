@@ -1,0 +1,15 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+#produtos {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  border: 1px solid gray;
+  padding: 10px;
+  width: 150px;
+}
